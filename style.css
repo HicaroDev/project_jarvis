@@ -15,3 +15,7 @@ main { padding: 8px 16px 40px; display: grid; gap: 22px; }
 .agendado { background: #1f4d7a; color: #bfe3ff; }
 .publicado { background: #1e6b43; color: #c9f5da; }
 .pendente { background: #6b4b1e; color: #ffe0b3; }
+nav[aria-label="Páginas de InstaPost"] ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 12px 16px 0; }
+nav[aria-label="Páginas de InstaPost"] a { display: inline-block; padding: 8px 12px; border-radius: 8px; background: #132a44; color: #E7EAF0; text-decoration: none; font-size: 15px; border: 1px solid #1d3a5c; }
+nav[aria-label="Páginas de InstaPost"] a[aria-current="page"] { border-color: #FF7A00; color: #FF7A00; }
+nav[aria-label="Páginas de InstaPost"] a:focus { outline: 3px solid #00C8FF; outline-offset: 3px; }
